@@ -13,6 +13,7 @@
     initActiveNavOnScroll();
     initScrollReveals();
     initHeroParallax();
+    initLightbox();
     initQuoteForm();
     setCopyrightYear();
   });
@@ -179,6 +180,60 @@
       },
       { passive: true }
     );
+  }
+
+  /**
+   * Accessible photo lightbox for Project Gallery, Team, and Facilities cards.
+   */
+  function initLightbox() {
+    const modal = document.getElementById('wtaLightbox');
+    const modalImg = document.getElementById('lightboxImg');
+    const modalCaption = document.getElementById('lightboxCaption');
+    const closeBtn = document.getElementById('lightboxClose');
+    if (!modal || !modalImg || !modalCaption || !closeBtn) return;
+
+    const cards = document.querySelectorAll('.gallery-card, .team-photo-card, .facility-card');
+    if (!cards.length) return;
+
+    const closeModal = () => {
+      modal.classList.remove('is-open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('menu-open');
+    };
+
+    cards.forEach((card) => {
+      card.setAttribute('tabindex', '0');
+      const openCard = () => {
+        const img = card.querySelector('img');
+        const cap = card.querySelector('figcaption');
+        if (!img) return;
+        modalImg.src = img.getAttribute('src');
+        modalImg.alt = img.getAttribute('alt') || '';
+        modalCaption.textContent = cap ? cap.textContent : '';
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('menu-open');
+        closeBtn.focus();
+      };
+
+      card.addEventListener('click', openCard);
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openCard();
+        }
+      });
+    });
+
+    closeBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('is-open')) {
+        closeModal();
+      }
+    });
   }
 
   /**
