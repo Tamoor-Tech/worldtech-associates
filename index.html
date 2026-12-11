@@ -33,7 +33,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
   <!-- Custom Stylesheet -->
-  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/style.css?v=6">
 </head>
 <body>
 
@@ -135,14 +135,13 @@
         <div class="hero-scrim" aria-hidden="true"></div>
       </div>
 
-      <div class="hero-hairline-v" aria-hidden="true"></div>
-
       <div class="container-fluid container-xxl px-3 px-md-4 px-xl-5 position-relative z-2">
-        <div class="hero-grid">
+        <div class="hero-grid hero-centered">
           <div class="hero-main">
             <div class="hero-brand-intro reveal-item">
               <span class="gold-hairline" aria-hidden="true"></span>
               <span>World Tech Associates &mdash; Karachi, Pakistan</span>
+              <span class="gold-hairline" aria-hidden="true"></span>
             </div>
 
             <h1 class="hero-headline reveal-item" id="heroHeading">
@@ -150,37 +149,34 @@
               <span class="line-wrap"><span class="line-inner">FOUNDATIONS OF</span></span>
               <span class="line-wrap"><span class="line-inner text-gold">INDUSTRIAL PROGRESS.</span></span>
             </h1>
-          </div>
 
-          <div class="hero-bottom-row">
-            <div class="hero-description-col reveal-item">
-              <p class="hero-description">
-                Industrial engineering and manufacturing built around precision boiler fabrication, heavy mechanical erection, plant maintenance, and disciplined site supervision.
-              </p>
-              <div class="hero-cta-group">
-                <a href="#services" class="btn-wta btn-wta-primary">
-                  <span>Explore Our Expertise</span>
-                  <i class="bi bi-arrow-down-right" aria-hidden="true"></i>
-                </a>
-                <a href="#projects" class="btn-wta btn-wta-secondary-light">
-                  <span>Discover Our Projects</span>
-                  <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
-                </a>
-              </div>
-            </div>
+            <p class="hero-description reveal-item">
+              Industrial engineering and manufacturing built on precision boiler fabrication, heavy mechanical erection, plant maintenance, and disciplined site supervision.
+            </p>
 
-            <div class="hero-meta-col reveal-item">
-              <div class="hero-meta-block">
-                <span class="meta-kicker">Core Disciplines</span>
-                <p class="meta-list">
-                  Advanced Manufacturing &bull; Structural Erection &bull; Mechanical Installation &bull; Plant Maintenance &bull; Industrial Engineering
-                </p>
-              </div>
-              <a href="#about" class="scroll-indicator" aria-label="Scroll to Company Introduction">
-                <span class="scroll-track" aria-hidden="true"><span class="scroll-thumb"></span></span>
-                <span class="scroll-label">Scroll</span>
+            <div class="hero-cta-group reveal-item">
+              <a href="#services" class="btn-wta btn-wta-primary">
+                <span>Explore Our Expertise</span>
+                <i class="bi bi-arrow-down-right" aria-hidden="true"></i>
+              </a>
+              <a href="#projects" class="btn-wta btn-wta-secondary-light">
+                <span>Discover Our Projects</span>
+                <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
               </a>
             </div>
+          </div>
+
+          <div class="hero-bottom-centered reveal-item">
+            <div class="hero-meta-block">
+              <span class="meta-kicker">Core Disciplines</span>
+              <p class="meta-list">
+                Advanced Manufacturing &bull; Structural Erection &bull; Mechanical Installation &bull; Plant Maintenance &bull; Industrial Engineering
+              </p>
+            </div>
+            <a href="#about" class="scroll-indicator" aria-label="Scroll to Company Introduction">
+              <span class="scroll-track" aria-hidden="true"><span class="scroll-thumb"></span></span>
+              <span class="scroll-label">Scroll</span>
+            </a>
           </div>
         </div>
       </div>
@@ -812,6 +808,29 @@
 
             <div class="direct-contact-stack mb-4">
               <div class="direct-contact-block">
+                <span class="direct-label">Phone &amp; WhatsApp</span>
+                <div class="contact-phones-list">
+                  <div class="contact-phone-row">
+                    <a href="tel:+923014912324" class="direct-value">
+                      <i class="bi bi-telephone me-2 text-gold" aria-hidden="true"></i>+92 301 4912324
+                    </a>
+                    <a href="https://wa.me/923014912324" target="_blank" rel="noopener noreferrer" class="whatsapp-pill" aria-label="Message +92 301 4912324 on WhatsApp">
+                      <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                      <span>WhatsApp</span>
+                    </a>
+                  </div>
+                  <div class="contact-phone-row">
+                    <a href="tel:+923452439648" class="direct-value">
+                      <i class="bi bi-telephone me-2 text-gold" aria-hidden="true"></i>+92 345 2439648
+                    </a>
+                    <a href="https://wa.me/923452439648" target="_blank" rel="noopener noreferrer" class="whatsapp-pill" aria-label="Message +92 345 2439648 on WhatsApp">
+                      <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                      <span>WhatsApp</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="direct-contact-block">
                 <span class="direct-label">Direct Email</span>
                 <a href="mailto:worldtechassociates01@gmail.com" class="direct-value">
                   worldtechassociates01@gmail.com
@@ -967,6 +986,11 @@
             <h3 class="footer-col-title">Contact Details</h3>
             <ul class="footer-contact-list">
               <li>
+                <span class="contact-kicker">Phone</span>
+                <a href="tel:+923014912324">+92 301 4912324</a>
+                <a href="tel:+923452439648">+92 345 2439648</a>
+              </li>
+              <li>
                 <span class="contact-kicker">Email</span>
                 <a href="mailto:worldtechassociates01@gmail.com">worldtechassociates01@gmail.com</a>
               </li>
@@ -979,10 +1003,13 @@
         </div>
       </div>
 
-      <!-- Copyright -->
+      <!-- Copyright & Development Credit -->
       <div class="footer-legal-bar">
         <p class="mb-0">&copy; <span id="currentYear"></span> World Tech Associates. All rights reserved.</p>
-        <p class="mb-0">Karachi, Pakistan</p>
+        <p class="mb-0 footer-credit">
+          Designed &amp; Developed by
+          <a href="https://www.google.com/search?q=brionex+technologies&rlz=1C1MMCH_enPK1155PK1157&oq=bri&gs_lcrp=EgZjaHJvbWUqCAgBEEUYJxg7MgYIABBFGDwyCAgBEEUYJxg7MgYIAhBFGDkyBggDECMYJzIGCAQQRRg7MgYIBRBFGDsyBggGEEUYPDIGCAcQRRg90gEIMjYyNmowajeoAgCwAgA&sourceid=chrome&source=chrome.ob&ie=UTF-8" target="_blank" rel="noopener noreferrer" class="footer-credit-link">Brionex Technologies</a>
+        </p>
       </div>
     </div>
   </footer>
@@ -1002,6 +1029,6 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
 
   <!-- Custom Script -->
-  <script src="js/script.js?v=5"></script>
+  <script src="js/script.js?v=6"></script>
 </body>
 </html>
